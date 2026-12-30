@@ -11,3 +11,15 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "no-cache"
+
+[[redirects]]
+  from = "/dashboard"
+  to = "https://joixktocuvosaophirnw.supabase.co/functions/v1/taalim-app/dashboard"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/register"
+  to = "https://joixktocuvosaophirnw.supabase.co/functions/v1/taalim-app/public?slug=british-language-academy"
+  status = 200
+  force = true
