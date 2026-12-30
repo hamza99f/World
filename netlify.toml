@@ -20,6 +20,6 @@
 
 [[redirects]]
   from = "/register"
-  to = "https://joixktocuvosaophirnw.supabase.co/functions/v1/taalim-app/public?slug=british-language-academy"
+  to = "https://joixktocuvosaophirnw.supabase.co/functions/v1/taalim-app/public"
   status = 200
   force = true
