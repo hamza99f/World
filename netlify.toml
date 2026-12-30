@@ -12,14 +12,26 @@
   [headers.values]
     Cache-Control = "no-cache"
 
+[[headers]]
+  for = "/dashboard.html"
+  [headers.values]
+    Content-Type = "text/html; charset=utf-8"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/register.html"
+  [headers.values]
+    Content-Type = "text/html; charset=utf-8"
+    Cache-Control = "no-store"
+
 [[redirects]]
   from = "/dashboard"
-  to = "https://joixktocuvosaophirnw.supabase.co/functions/v1/taalim-app/dashboard"
+  to = "/dashboard.html"
   status = 200
   force = true
 
 [[redirects]]
   from = "/register"
-  to = "https://joixktocuvosaophirnw.supabase.co/functions/v1/taalim-app/public"
+  to = "/register.html"
   status = 200
   force = true
